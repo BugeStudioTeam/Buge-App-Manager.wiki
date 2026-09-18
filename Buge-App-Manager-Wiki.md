@@ -13,7 +13,7 @@ This Wiki aims to help you fully understand and utilize Buge App Manager. Whethe
 ### 1. System Requirements
 Before you begin, please ensure your device meets the following minimum requirements:
 *   **Android Version**: Android 8.0 (API 26) or higher.
-*   **Shizuku**: The Shizuku service must be installed and authorized on your device. Shizuku is the core bridge that enables this tool's advanced management features.
+*   **Shizuku or ROOT**: The Shizuku or ROOT service must be installed and authorized on your device. Shizuku is the core bridge that enables this tool's advanced management features.
 
 ### 2. Installation
 *   You can download the latest APK package from the [project's Releases page](https://github.com/BugeStudioTeam/Buge-App-Manager/releases) and install it.
