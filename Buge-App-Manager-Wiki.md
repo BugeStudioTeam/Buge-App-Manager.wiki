@@ -2,7 +2,7 @@
 
 Welcome to the official Wiki for **Buge App Manager**!
 
-Buge App Manager is a powerful Android utility application designed for advanced app and permission management. By integrating with **Shizuku**, it allows you to gain granular control over your device's apps and permissions without requiring root access. Its interface follows the **Material Design 3 Expressive** guidelines, offering you a modern and intuitive experience.
+Buge App Manager is a powerful Android utility application designed for advanced app and permission management. By integrating with **Shizuku** or **ROOT**, it allows you to gain granular control over your device's apps and permissions without requiring root access. Its interface follows the **Material Design 3 Expressive** guidelines, offering you a modern and intuitive experience.
 
 This Wiki aims to help you fully understand and utilize Buge App Manager. Whether you are a first-time user or looking to explore advanced features, you will find the guides you need here.
 
