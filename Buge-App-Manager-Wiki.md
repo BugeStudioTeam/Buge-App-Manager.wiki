@@ -19,10 +19,10 @@ Before you begin, please ensure your device meets the following minimum requirem
 *   You can download the latest APK package from the [project's Releases page](https://github.com/BugeStudioTeam/Buge-App-Manager/releases) and install it.
 *   The project also plans to be available on app stores like F-Droid. Please check the project homepage for the latest updates.
 
-### 3. Authorizing Shizuku
-1.  Ensure the Shizuku service is running on your device.
-2.  Open Buge App Manager. The app will automatically detect the Shizuku status.
-3.  Follow the in-app prompts to authorize Buge App Manager to use the Shizuku service. This step is necessary for all advanced features to work.
+### 3. Authorizing Shizuku or ROOT
+1.  Ensure the Shizuku or ROOT service is running on your device.
+2.  Open Buge App Manager. The app will automatically detect the Shizuku or ROOT status.
+3.  Follow the in-app prompts to authorize Buge App Manager to use the Shizuku or ROOT service. This step is necessary for all advanced features to work.
 
 ---
 
